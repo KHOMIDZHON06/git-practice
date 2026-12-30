@@ -1,2 +1,4 @@
 Hello world
 My name is Khomidzhon
+im 20 years old
+im web-developer
